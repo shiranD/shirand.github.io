@@ -31,8 +31,13 @@
   type: time_table
   contents:
     - title: Research Scientist
+      institution: UL Research Institutes
+      year: 2026- 
+      description:
+        - As a researcher my main activities are conducting research to develop evalaution frameworks to evalaute safety of AI systems.
+    - title: Research Scientist
       institution: Northeastern University
-      year: 2023 - 
+      year: 2023-2026 
       description:
         - As a researcher my main activities are conducting research on technical and socio-technical domains as well as consulting.
         - title: A prominent topic in researching long-tails of distributions and identities.
@@ -86,7 +91,7 @@
   contents:
     - year: 2026
       items:
-        - Navigating Risk - From Awareness to Accountability, Future of Science Seminar, MetaGov
+        - Navigating Risk -- From Awareness to Accountability, Future of Science Seminar, MetaGov
     - year: 2025
       items:
         - Generative AI as a Search Engine, Responsible AI workshop series Northeastern University
